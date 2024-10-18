@@ -28,6 +28,6 @@ Here’s a screenshot of the main page of the PlaceToGrow application:
 
 ### Sites Diagram
 
-![Sites Diagram](https://github.com/tibisay56/placetogrow/blob/develop/public/Documents/sites-diagram.png?raw=true)
+![Sites Diagram](https://github.com/tibisay56/placetogrow/blob/develop/public/Documents/sites.png?raw=true)
 
 **Figure 3:** Diagram illustrating the structure and relationships of sites in the PlaceToGrow Project.
