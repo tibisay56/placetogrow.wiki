@@ -1,11 +1,11 @@
-# Bienvenido a la Wiki de PlaceToGrow
+# Welcome to the PlaceToGrow Wiki
 
-Esta wiki documenta el proyecto **PlaceToGrow**. Aquí encontrarás información sobre los módulos clave, cómo contribuir, y las especificaciones técnicas.
+This wiki documents the PlaceToGrow project. Here you will find information about key modules, how to contribute, and technical specifications.
 
-## Documentación
-- [Guía de Instalación](instalacion)
-- [Estructura del Proyecto](estructura)
-- [Manual de Usuario](manual-usuario)
+## Documentation
+- [Installation Guide](instalacion)
+- [Project Structure](estructura)
+- [User Manual](manual-usuario)
 
 ## Diagramas
-![Diagrama de Entidades](https://github.com/usuario/repo/blob/main/diagrama.png)
+![Entity Diagram](https://github.com/usuario/repo/blob/main/diagrama.png)
