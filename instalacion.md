@@ -23,12 +23,12 @@ Before you begin, make sure you have the following installed:
 
 2. **Install Dependencies:**
 
-   Install PHP dependencies:
+   * Install PHP dependencies:
 
    ```bash
    composer install
   
-   Install JavaScript dependencies:
+   * Install JavaScript dependencies:
    
    ```bash
    npm install
