@@ -13,25 +13,17 @@ Before you begin, make sure you have the following installed:
 
 ## Steps to Install
 
-1. **Clone the repository:**
+1. Clone this repository to your local machine:
 
-   Open your terminal and run the following commands:
+```
+       git clone https://github.com/tibisay56/placetogrow.git
+```
+2. Install project dependencies using Composer and NPM:
 
-   ```bash
-   git clone https://github.com/<your-username>/placetogrow.git
-   cd placetogrow
-
-2. **Install Dependencies:**
-
-   * Install PHP dependencies:
-
-   ```bash
-   composer install
-  
-   * Install JavaScript dependencies:
-   
-   ```bash
-   npm install
+```
+        composer install
+        npm install
+```
 
 3. Copy the .env.example configuration file and create a new one named .env. Then, update the environment variables according to your configuration:
 
