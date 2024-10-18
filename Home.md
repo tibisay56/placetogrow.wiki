@@ -7,7 +7,13 @@ This wiki documents the PlaceToGrow project. Here you will find information abou
 - [Project Structure](estructura)
 - [User Manual](manual-usuario)
 
-## Diagramas
+## Main Page Screenshot
+
+Here’s a screenshot of the main page of the PlaceToGrow application:
+
+![Main Page Screenshot](https://github.com/tibisay56/placetogrow/blob/develop/public/Documents/main-page.png?raw=true)
+
+## Diagrams
 
 ### Entity-Relationship Diagram
 ![Entity-relationship diagram](https://github.com/tibisay56/placetogrow/blob/develop/public/Documents/microsites.png?raw=true)
