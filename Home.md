@@ -8,4 +8,4 @@ This wiki documents the PlaceToGrow project. Here you will find information abou
 - [User Manual](manual-usuario)
 
 ## Diagramas
-![Entity-relationship diagram](https://github.com/tibisay56/placetogrow/blob/main/public/Documents/microsites.png?raw=true)
+![Entity-relationship diagram](https://github.com/tibisay56/placetogrow/blob/develop/public/Documents/microsites.png?raw=true)
