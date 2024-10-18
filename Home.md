@@ -16,7 +16,7 @@ This wiki documents the PlaceToGrow project. Here you will find information abou
 
 ### Login Process Flowchart
 
-![Login Process Flowchart](https://github.com/tibisay56/placetogrow/blob/develop/public/Documents/login-process-flowchart.png?raw=true)
+![Login Process Flowchart](https://github.com/tibisay56/placetogrow/blob/develop/public/Documents/Login.png?raw=true)
 
 **Figure 2:** Flowchart illustrating the login process for the PlaceToGrow Project.
 
