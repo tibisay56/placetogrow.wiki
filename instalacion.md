@@ -26,8 +26,10 @@ Before you begin, make sure you have the following installed:
    Install PHP dependencies:
 
    ```bash
-
-  Install JavaScript dependencies:
-  ```bash
-  npm install
+   composer install
+  
+   Install JavaScript dependencies:
+   
+   ```bash
+   npm install
 
