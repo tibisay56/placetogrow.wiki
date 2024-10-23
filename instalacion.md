@@ -6,10 +6,17 @@ Follow these steps to install and set up the project locally:
 
 Before you begin, make sure you have the following installed:
 
-- [Node.js](https://nodejs.org/)
+- [Node.js v22.3.0](https://nodejs.org/)
 - [Composer](https://getcomposer.org/)
-- [MySQL](https://www.mysql.com/)
-- PHP 8.x or higher
+- [MySQL 8.3.0](https://www.mysql.com/)
+- [PHP 8.3.7 or higher](https://www.php.net/releases/8.3/en.php)
+- [Laravel Framework 11.4.0](https://laravel.com/docs/11.x)
+- [Vite 5.0](https://vitejs.dev/)
+- [Vue 3.4.0](https://v3.vuejs.org/)
+- [Tailwind CSS 3.2.1](https://tailwindcss.com/)
+- [Inertia.js](https://inertiajs.com/):
+  - [@inertiajs/inertia](https://www.npmjs.com/package/@inertiajs/inertia)
+  - [@inertiajs/inertia-vue3](https://www.npmjs.com/package/@inertiajs/inertia-vue3)
 
 ## Steps to Install
 
